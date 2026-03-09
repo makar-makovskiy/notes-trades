@@ -1,0 +1,19 @@
+public/blocks/header/header.css
+
+.header {
+
+    background: #222;
+
+    color: white;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+.header__title {
+
+    margin: 0;
+
+}

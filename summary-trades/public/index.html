@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Обмен конспектами</title>
+
+    <link rel="stylesheet" href="css/page/page.css">
+    <link rel="stylesheet" href="css/header/header.css">
+    <link rel="stylesheet" href="css/upload/upload.css">
+    <link rel="stylesheet" href="css/notes/notes.css">
+
+</head>
+
+<body class="page">
+
+<header class="header">
+
+    <h1 class="header__title">
+        Обмен конспектами
+    </h1>
+
+</header>
+
+
+<main class="page__content">
+
+<section class="upload">
+
+    <h2 class="upload__title">
+        Загрузить конспект
+    </h2>
+
+    <form
+        class="upload__form"
+        id="uploadForm"
+    >
+
+        <input
+            class="upload__input"
+            type="file"
+            name="note"
+            required
+        >
+
+        <button class="upload__button">
+            Загрузить
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<section class="notes">
+
+    <h2 class="notes__title">
+        Доступные конспекты
+    </h2>
+
+    <div
+        class="notes__list"
+        id="notesList"
+    ></div>
+
+</section>
+
+</main>
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

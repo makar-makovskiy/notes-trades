@@ -1,0 +1,47 @@
+public/blocks/upload/upload.css
+
+.upload {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 6px;
+
+    margin-bottom: 20px;
+
+}
+
+.upload__title {
+
+    margin-bottom: 15px;
+
+}
+
+.upload__form {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+.upload__input {
+
+    flex: 1;
+
+}
+
+.upload__button {
+
+    padding: 10px 20px;
+
+    background: #007bff;
+
+    border: none;
+
+    color: white;
+
+    cursor: pointer;
+
+}

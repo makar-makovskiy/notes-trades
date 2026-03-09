@@ -1,0 +1,21 @@
+public/blocks/page/page.css
+
+.page {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f4f4f4;
+
+}
+
+.page__content {
+
+    width: 800px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+}

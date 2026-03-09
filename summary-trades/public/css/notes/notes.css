@@ -1,0 +1,49 @@
+public/blocks/notes/notes.css
+
+.notes {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 6px;
+
+}
+
+.notes__title {
+
+    margin-bottom: 15px;
+
+}
+
+.notes__list {
+
+    display: flex;
+
+flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.notes__item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    background: #eeeeee;
+
+    padding: 10px;
+
+    border-radius: 4px;
+
+}
+
+.notes__link {
+
+    text-decoration: none;
+
+    color: #007bff;
+
+}
